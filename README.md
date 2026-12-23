@@ -11,3 +11,5 @@ Two distinctly designed responsive static prototypes using fictional data. No re
 Import this repository, select Other framework, root directory repository root, output directory `public`; no build or environment variables are necessary. Vercel will serve the two routes under the selected project's deployment domain. The root opens Apex by default.
 
 To run locally: `python3 -m http.server 8080 --directory public`, then open /apex/ or /folio/.
+
+FOLIO v2 follows Apple's [Design principles](https://developer.apple.com/design/human-interface-guidelines/design-principles/) and [Motion guidance](https://developer.apple.com/design/human-interface-guidelines/motion), using the existing MIT-licensed [Motion](https://github.com/motiondivision/motion) JavaScript animation engine for scene entrances, spring-driven cards, visible profile-fit progress, and section transitions. APEX is kept visually unchanged. Respecting reduced motion removes decorative effects.
