@@ -443,3 +443,42 @@ html[data-design=folio]{--bg:#f5f5f7;--ink:#1d1d1f;--card:#fff;--nav:#f5f5f7e8;-
 [data-design=folio] .folio-detail .linebar i{background:#0066cc}
 @media(max-width:1049px){[data-design=folio] .folio-selection-halo{display:none}}
 @media(max-width:640px){.folio-v2-hero{margin-bottom:52px}.folio-v2-copy .folio-issue{margin-bottom:12px}.folio-v2-copy h1{margin-bottom:15px}.folio-v2-lead{margin-bottom:16px}.folio-v2-hero{gap:17px}.folio-v2-image{height:clamp(265px,70vw,340px)}.folio-v2-caption{font-size:11px}}
+
+/* FOLIO v3: in-page Career navigation and an aligned control system. */
+[data-design=folio] #career-studio{scroll-margin-top:calc(var(--folio-header-height,76px) + 20px)}
+[data-design=folio] #career-studio:focus{outline:none}
+[data-design=folio] #career-studio:focus-visible{outline:2px solid #0071e3;outline-offset:8px;border-radius:12px}
+[data-design=folio] .folio-tool-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+[data-design=folio] .folio-tool-card{display:flex;flex-direction:column;align-items:flex-start}
+[data-design=folio] .folio-tool-card .folio-linkbtn{margin-top:auto}
+[data-design=folio] .folio-directory .folio-filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:end;max-width:760px}
+[data-design=folio] .folio-filters label{min-width:0;max-width:none;font-size:13px;gap:5px}
+[data-design=folio] .folio-filters select,[data-design=folio] .folio-filters [data-act=clear]{width:100%;height:46px;min-height:46px;max-height:46px;margin:0;border:1px solid #d5d5db;border-radius:13px;background:#fff;color:#1d1d1f;font-size:14px;font-weight:600;padding:0 13px;box-shadow:none;line-height:normal}
+[data-design=folio] .folio-filters [data-act=clear]{display:flex;align-items:center;justify-content:center;color:#0066cc;transition:background .2s,border-color .2s}
+[data-design=folio] .folio-filters [data-act=clear]:hover{background:#ecf3ff;border-color:#c7dbf5}
+@media(max-width:1050px){[data-design=folio] .folio-tool-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:767px){[data-design=folio] #career-studio{scroll-margin-top:88px}[data-design=folio] .folio-tool-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){[data-design=folio] .folio-directory .folio-filters{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}[data-design=folio] .folio-filters [data-act=clear]{grid-column:1/-1}}
+/* Route targets are programmatic focus landmarks, not giant framed controls. */
+[data-design=folio] #main:focus,[data-design=folio] #career-studio:focus{outline:none}
+@media(min-width:1051px){[data-design=folio] .folio-tool-card{min-height:clamp(282px,calc(100svh - 550px),370px)}}
+/* APEX audit found the same stretched clear control and a clipped mobile moderation table.
+   Only these objective geometry defects are changed; APEX visual concept remains intact. */
+[data-design=apex] main .filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:end;gap:12px;max-width:720px}
+[data-design=apex] main .filters label{min-width:0;max-width:none;font-size:13px;gap:5px}
+[data-design=apex] main .filters select,[data-design=apex] main .filters [data-act=clear]{width:100%;height:46px;min-height:46px;max-height:46px;min-width:0;line-height:normal;padding:0 12px;margin:0;border-radius:12px;font-size:14px;font-weight:650}
+@media(max-width:480px){[data-design=apex] main .filters{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}[data-design=apex] main .filters [data-act=clear]{grid-column:1/-1}}
+@media(max-width:640px){
+ [data-design=apex] .table{overflow:visible}
+ [data-design=apex] .table table{display:block;min-width:0;width:100%}
+ [data-design=apex] .table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ [data-design=apex] .table tbody{display:grid;gap:12px}
+ [data-design=apex] .table tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 12px;border:1px solid var(--line);border-radius:14px;padding:12px}
+ [data-design=apex] .table td{display:flex;flex-direction:column;align-items:flex-start;gap:6px;min-width:0;overflow-wrap:anywhere;border:0;padding:0}
+ [data-design=apex] .table td::before{font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:650}
+ [data-design=apex] .table td:nth-child(1)::before{content:'Listing'}
+ [data-design=apex] .table td:nth-child(2)::before{content:'Employer'}
+ [data-design=apex] .table td:nth-child(3)::before{content:'Status'}
+ [data-design=apex] .table td:nth-child(4)::before{content:'Action'}
+ [data-design=apex] .table td button{width:100%;min-height:44px;padding:8px 10px;text-align:center}
+}
