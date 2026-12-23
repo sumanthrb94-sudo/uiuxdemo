@@ -482,3 +482,13 @@ html[data-design=folio]{--bg:#f5f5f7;--ink:#1d1d1f;--card:#fff;--nav:#f5f5f7e8;-
  [data-design=apex] .table td:nth-child(4)::before{content:'Action'}
  [data-design=apex] .table td button{width:100%;min-height:44px;padding:8px 10px;text-align:center}
 }
+
+/* A continuous Folio experience: directory and career are anchored sections, not page swaps. */
+[data-design=folio] .folio-directory-inline{min-width:0;padding:0;scroll-margin-top:100px;outline:none}
+[data-design=folio] .folio-directory-inline .folio-heading h2{font-size:clamp(31px,3.45vw,51px);margin:9px 0 12px}
+[data-design=folio] .folio-directory-inline .folio-heading{align-items:end}
+[data-design=folio] .folio-directory-inline .folio-detail{top:110px}
+[data-design=folio] #job-directory:focus{outline:none}
+@media(max-width:767px){[data-design=folio] .folio-directory-inline .folio-heading h2{font-size:clamp(30px,8.8vw,35px)}}
+
+[data-design=folio] .folio-directory-inline .folio-heading h2{font-family:inherit;font-weight:660;letter-spacing:-.048em;line-height:1.09}
