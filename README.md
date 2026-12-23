@@ -1,5 +1,13 @@
 # Nextwork — dual job-portal UI demo
+Two distinctly designed responsive static prototypes using fictional data. No real accounts, payments, AI calls, applications, credentials or backend integration.
 
-Two distinctly designed responsive prototypes using fictional data. No real accounts, external applications, payment or backend integration.
+- `/apex/`: immersive Apple-inspired discovery and career workflows.
+- `/folio/`: editorial job-first workspace with side rail and job digest.
+- Candidate, employer, admin, saved roles, sample applications, search, match breakdown and career tools.
+- Locally hosted Inter and Motion; responsive WebP images, fluid transitions, keyboard access and reduced motion.
+- Legacy `?design=apex` and `?design=folio` links are supported.
 
-Vercel: import the repo, Framework Other, root directory repository root, static output `public`. After deployment visit `/apex/` and `/folio/`.
+## Deploy on Vercel
+Import this repository, select Other framework, root directory repository root, output directory `public`; no build or environment variables are necessary. Vercel will serve the two routes under the selected project's deployment domain. The root opens Apex by default.
+
+To run locally: `python3 -m http.server 8080 --directory public`, then open /apex/ or /folio/.
